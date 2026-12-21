@@ -1,0 +1,3 @@
+iqoptionapi @ git+https://github.com/iqoptionapi/iqoptionapi.git
+flask>=3.0
+python-dotenv>=1.0
